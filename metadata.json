@@ -1,0 +1,6 @@
+{
+  "name": "AuraCRM - AI-Powered CRM for Teams & Freelancers",
+  "description": "An intelligent, AI-first CRM designed for freelancers, agencies, and small teams to automate customer lifecycles, pipelines, tasks, and sales insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

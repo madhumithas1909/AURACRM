@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* ============================================================
+   AURA CRM - PERFECT CONTRAST STYLESHEET
+   ============================================================ */
+
+/* 1. LIGHT PAGE BASE */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 2. MAIN DASHBOARD NUMBERS & HEADINGS ($0.00, 8, 2, 33%) */
+main h1, main h2, main h3, main h4, main h5, main h6, 
+main .font-bold, main .font-semibold, 
+main .text-xl, main .text-2xl, main .text-3xl, main .text-4xl, main .text-5xl {
+  color: #0f172a !important;
+}
+
+/* 3. LIGHT CARDS & CONTAINERS */
+.bg-white, .bg-slate-50, .bg-slate-100, .bg-gray-50, .bg-gray-100 {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+/* Subtitles on Light Cards */
+main .text-slate-400, main .text-slate-500, main .text-slate-600, 
+main .text-gray-400, main .text-gray-500, main .text-gray-600 {
+  color: #475569 !important;
+}
+
+/* ============================================================
+   4. LEFT SIDEBAR FIX - BRIGHT WHITE & CRISP LIGHT TEXT
+   ============================================================ */
+aside, [class*="sidebar"], [class*="Sidebar"] {
+  background-color: #0f172a !important;
+}
+
+/* All links, text, icons & titles in sidebar */
+aside *, [class*="sidebar"] *, [class*="Sidebar"] * {
+  color: #f1f5f9 !important; /* Bright crisp light gray */
+}
+
+/* Sidebar App Title, User Profile & Active Nav Links */
+aside h1, aside h2, aside h3, aside .font-bold, aside .font-semibold,
+aside .active, aside [class*="active"], aside button, aside a {
+  color: #ffffff !important; /* Pure White */
+}
+
+/* Sidebar Category Headers ("OVERVIEW", "SALES & CRM") */
+aside .text-xs, aside [class*="uppercase"] {
+  color: #94a3b8 !important; /* Muted bright slate */
+  font-weight: 700 !important;
+}
+
+/* ============================================================
+   5. COLORED BANNERS & BUTTONS (Purple AI Banners, Blue Buttons)
+   ============================================================ */
+.bg-indigo-600, .bg-indigo-700, .bg-violet-600, .bg-purple-600, .bg-purple-500,
+.bg-emerald-600, .bg-rose-600, .bg-amber-600,
+button.bg-indigo-600 {
+  color: #ffffff !important;
+}
+
+.bg-indigo-600 *, .bg-indigo-700 *, .bg-violet-600 *, .bg-purple-600 *, .bg-purple-500 *,
+.bg-emerald-600 *, .bg-rose-600 *, .bg-amber-600 * {
+  color: #ffffff !important;
+}
+
+/* 6. VIBRANT ACCENT METRICS (+15.6%, +12.7%, +8.2%) */
+.text-emerald-400, .text-emerald-500, .text-emerald-600, .text-green-500, .text-green-600 {
+  color: #15803d !important; /* Deep Green */
+  font-weight: 700;
+}
+
+.text-blue-500, .text-blue-600, .text-indigo-500, .text-indigo-600 {
+  color: #1d4ed8 !important; /* Deep Blue */
+  font-weight: 600;
+}
+
+/* 7. INPUT FIELDS & SEARCH BOXES */
+input, select, textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #060f1c !important;
+}
